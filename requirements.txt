@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain-groq
+langchain-community
+requests
+gradio
+ddgs
+python-dotenv
